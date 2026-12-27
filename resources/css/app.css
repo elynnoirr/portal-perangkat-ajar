@@ -4,6 +4,54 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+  --color-deep-navy: #0F172A;
+  --color-warm-gold: #D97706;
+  --color-primary: #0F172A;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #EEF0FF;
+  --color-on-primary-container: #0F172A;
+  --color-accent: #D97706;
+  --color-on-accent: #0F172A;
+  --color-accent-container: #FFEDE3;
+  --color-on-accent-container: #4D2600;
+  --color-accent-text: #904D00;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #0F172A;
+  --color-surface-container-low: #F8FAFC;
+  --color-surface-container: #F1F5F9;
+  --color-surface-container-high: #E2E8F0;
+  --color-on-surface-variant: #38485D;
+  --color-outline: #68788F;
+  --color-outline-variant: #CBD5E1;
+  --color-error: #BF0715;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFEDEA;
+  --color-on-error-container: #690005;
+  --color-success: #006E2D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #C5FFC8;
+  --color-on-success-container: #003914;
+  --color-inverse-surface: #0F172A;
+  --color-inverse-on-surface: #FFFFFF;
+
+  --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-headline: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-title: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-label: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-DEFAULT: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 64px;
 }
