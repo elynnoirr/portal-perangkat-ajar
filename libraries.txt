@@ -1,0 +1,5 @@
+laravel/framework 13
+tailwindcss
+alpinejs
+vite
+PHP extension: pdo_pgsql
